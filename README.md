@@ -12,7 +12,7 @@
 
 ## 下载与安装
 
-在项目的 [Releases（发布版本）](https://github.com/REDR-Works/CangShuJian/releases) 中打开 **v1.0.0**，从 **Assets（下载文件）** 下载 `藏书间 v1.0.0.zip`。完整解压后运行 `藏书间 v1.0.0.exe`，同目录附有使用说明。
+在项目的 [Releases（发布版本）](https://github.com/REDR-Works/CangShuJian/releases) 中打开 **v1.0.0**，从 **Assets（下载文件）** 下载 `CangShuJian-v1.0.0.zip`。完整解压后运行 `藏书间 v1.0.0.exe`，同目录附有使用说明。
 
 支持 Windows 10 / 11 x64。安装程序未做数字签名，请从本项目的发布页下载并核对 ZIP 的 SHA-256 校验值。电脑缺少 Microsoft Edge WebView2 时，安装向导需要联网补齐。
 
