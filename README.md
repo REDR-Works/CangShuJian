@@ -1,5 +1,9 @@
 # 藏书间
 
+[![最新版本](https://img.shields.io/github/v/release/REDR-Works/CangShuJian?label=最新版本&color=216367)](https://github.com/REDR-Works/CangShuJian/releases/latest)
+[![累计下载](https://img.shields.io/github/downloads/REDR-Works/CangShuJian/total?label=累计下载&color=3478ad)](https://github.com/REDR-Works/CangShuJian/releases)
+![支持系统](https://img.shields.io/badge/支持系统-Windows%2010%20%2F%2011%20x64-596475)
+
 藏书间（CangShuJian）是一款 Windows 本地实体收藏管理软件。你可以按画师整理漫画、同人志、画集、杂志和动漫周边。买书前，搜一下书名，再按语言版本和收藏状态筛选，就能查清哪一版已经到手、哪一版还在路上。
 
 **English** · CangShuJian is a Windows desktop app for cataloging physical collections of manga, doujinshi, art books, magazines, and anime merchandise. Organize items by artist, browse covers, and import or export Excel spreadsheets. Your collection is stored locally.
